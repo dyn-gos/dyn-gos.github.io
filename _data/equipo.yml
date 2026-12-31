@@ -1,0 +1,34 @@
+# El orden es el de la página del equipo.
+# ficha: geologia, fisica-y-quimica, genetica, botanica-y-ecologia, biologia o informatica
+- nombre: Pedro Álvarez-Lloret
+  especialidad: Geología
+  ficha: geologia
+  afiliacion: "**Departamento de Geología, Universidad de Oviedo**, Oviedo, España."
+
+- nombre: Cristina Aznarte-Mellado
+  especialidad: Física y Química
+  ficha: fisica-y-quimica
+  afiliacion: "**Departamento de Física y Química, IES Aricel**, Albolote, Granada, España."
+  web: http://cristinaaznarte.com/
+
+- nombre: Rafael Navajas-Pérez
+  especialidad: Genética
+  ficha: genetica
+  afiliacion: "**Departamento de Genética, Universidad de Granada**, Granada, España."
+  web: http://www.rafaelnavajas.eu/
+
+- nombre: Diego Nieto-Lugilde
+  especialidad: Botánica y Ecología
+  ficha: botanica-y-ecologia
+  afiliacion: "**Departamento de Botánica, Ecología y Fisiología Vegetal, Universidad de Córdoba**, Córdoba, España."
+  web: https://dnietolugilde.com/
+
+- nombre: Marta Nieto-Lugilde
+  especialidad: Biología
+  ficha: biologia
+  afiliacion: "**Department of Biology, Duke University**, Durham, NC, Estados Unidos."
+
+- nombre: Carlos J. Torrecilla-Salinas
+  especialidad: Informática
+  ficha: informatica
+  afiliacion: "**Departamento de Lenguajes y Sistemas, Universidad de Sevilla**, Sevilla, España y **WISE Lab, Vrije Universiteit Brussel**, Bruselas, Bélgica."

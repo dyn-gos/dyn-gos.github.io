@@ -1,0 +1,12 @@
+<header class="cabecera">
+  <div class="caja">
+    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/marca/dyngos-horizontal-fondo-claro.svg' | relative_url }}" alt="Dyngos, inicio" width="148" height="38"></a>
+    <nav aria-label="Principal">
+      <ul>
+        {%- for enlace in site.menu %}
+        <li><a href="{{ enlace.url | relative_url }}"{% if page.url == enlace.url %} aria-current="page"{% elsif page.collection == "portfolio" and enlace.url == "/juegos/" %} aria-current="true"{% endif %}>{{ enlace.texto }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

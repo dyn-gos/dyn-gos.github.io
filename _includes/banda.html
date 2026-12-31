@@ -1,0 +1,15 @@
+{%- comment -%} Cabecera pizarra de las páginas interiores. Las fichas se apoyan en el borde. {%- endcomment -%}
+{%- assign fichas = include.fichas | default: "" | split: " " %}
+<div class="banda{% if fichas.size > 0 %} con-fichas{% endif %}{% if fichas.size == 6 %} seis{% endif %}">
+  <div class="caja">
+    <div class="banda-texto">
+      <h1>{{ include.titulo }}</h1>
+      {% if include.entrada %}<p class="entrada">{{ include.entrada }}</p>{% endif %}
+    </div>
+    {%- if fichas.size > 0 %}
+    <div class="fila-fichas" aria-hidden="true">
+      {%- for f in fichas %}{% include ficha.html ficha=f fondo="oscuro" %}{% endfor -%}
+    </div>
+    {%- endif %}
+  </div>
+</div>

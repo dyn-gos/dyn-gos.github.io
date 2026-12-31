@@ -1,12 +1,9 @@
 ---
-layout: page
-title: "DyNGoS" 
-subtitle: "Dynamic Network for Gamification of Science"   
-feature-img: "assets/img/own/dyngo_feat.png" 
-permalink: /index.html               # Set a permalink your your page
-hide: true                           # Prevent the page title to appear in the navbar
+layout: portada
+title: Dyngos
+permalink: /index.html
+titular: Aprender ciencia es cosa de juego
+entrada: Juegos de mesa y digitales, creados por docentes e investigadores para el aula y para casa.
 ---
 
-DyNGoS es una red de investigadores dedicada a la creación de juegos didácticos relacionados con la ciencia. En esta web puedes encontrar todos los juegos que hemos desarrollado hasta el momento. Nuestra misión es:
-
-{% include goals.html %}
+Dyngos es una red de docentes e investigadores de distintas ciencias que diseña juegos para aprender. Nos hicimos amigos en las aulas y los laboratorios de la Universidad de Granada, y nos unen la enseñanza, la divulgación y los juegos de mesa. Creamos juegos, los compartimos y ponemos a prueba su valor educativo.

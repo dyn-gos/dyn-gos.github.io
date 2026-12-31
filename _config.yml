@@ -1,57 +1,44 @@
-# SITE CONFIGURATION
-baseurl: ""
+# Web de Dyngos. Se publica con GitHub Pages desde la rama master.
 url: "https://dyn-gos.github.io"
+baseurl: ""
 
-# THEME-SPECIFIC CONFIGURATION
-title: DyNGoS      # site's title
-description: "Dynamic Network for Gamification of Science"      # used by search engines
-avatar: assets/img/own/logo_cris.png                         # Empty for no avatar in navbar
-favicon: assets/favicon.ico                             # Icon displayed in the tab
+title: Dyngos
+tagline: Juegos para aprender ciencia
+description: "Dyngos crea juegos para aprender ciencia, dentro y fuera del aula."
+lang: es
+locale: es_ES
 
-# Header and footer text
-header_text: DyNGoS  # Change Blog header text
-header_feature_image: assets/img/own/dyngo_feat.png
-footer_text: "Contacto: sciencesupgame@gmail.com"
+# Contacto (pie de todas las páginas)
+correo: sciencesupgame@gmail.com
+github: https://github.com/dyn-gos
+youtube: https://www.youtube.com/channel/UC_ngD-0-CsJHp2nJVq7IGzQ
 
-# Blog
-excerpt: true                                           # Or "truncate" (first 250 characters), "false" to disable
-post_navigation: true
-color_image: /assets/img/lineart.png                    # A bit transparent for color posts.
+# Menú de la cabecera
+menu:
+  - { texto: Juegos, url: /juegos/ }
+  - { texto: Equipo, url: /about/ }
+  - { texto: Publicaciones, url: /publications/ }
 
-# Features
-# More in the _data folder for share buttons, author and language
-# For layout customization, go to the "_sass > base" folder, and check "_variables.scss"
-katex: false                                             # Enable if using math markup
-mermaid: true                                           # Enable mermaid-js for sequence and diagrams
-google_analytics:                                       # Tracking ID, e.g. "UA-000000-01"
-cookie_consent: true                                   # To respect the usage of cookies
-color_theme: light                                       # auto, dark or light
+# El diseño está en este mismo repositorio. Con «null», GitHub Pages no añade
+# su tema por defecto ni depende de ninguno ajeno.
+theme: null
+plugins: [jekyll-seo-tag, jekyll-feed]
 
-# Comments
-comments:
-  disqus_shortname:                                     # Your discus shortname for comments
-  cusdis_app_id:                                        # Your cusdis data-app-id
-  utterances:                                           # Enable by filling below information. For more info, go to https://utteranc.es
-    repo:                                               # your public comments repository (e.g. owner/repo)
-    issue-term:                                         # Issue term (e.g. "comment" consider issues with this word in the title as comments)
-
-# PAGINATION
-paginate: 5
-paginate_path: "/blog/page:num"
-
-# PORTFOLIO & GOALS
 collections:
-  portfolio:
+  portfolio:                 # los juegos
     output: true
     permalink: /:collection/:name
-  goals:
-    output: true
 
-# BUILD SETTINGS
-sass:
-  style: compressed
-plugins: [jekyll-paginate, jekyll-seo-tag, jekyll-feed]
-exclude: [".jekyll-cache", ".idea", "vendor/*", "assets/node_modules/*"]
+defaults:
+  - scope: { path: "" }
+    values:
+      image:                 # imagen al compartir un enlace
+        path: /assets/img/marca/compartir-1200x630.png
+        width: 1200
+        height: 630
+        alt: "Dyngos. Juegos para aprender ciencia"
+  - scope: { path: "", type: portfolio }
+    values:
+      layout: juego
 
-# theme: type-on-strap                                  # if using the theme as a jekyll theme gem
-remote_theme: sylhare/Type-on-Strap                     # If using as a remote_theme in github
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor, .jekyll-cache]

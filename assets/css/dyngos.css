@@ -1,0 +1,211 @@
+/* Web de Dyngos. Colores y letra: guía de uso de la marca. */
+@font-face { font-family: Lexend; font-weight: 400; font-display: swap; src: url("../fonts/lexend/lexend-400.woff2") format("woff2"); }
+@font-face { font-family: Lexend; font-weight: 600; font-display: swap; src: url("../fonts/lexend/lexend-600.woff2") format("woff2"); }
+@font-face { font-family: Lexend; font-weight: 800; font-display: swap; src: url("../fonts/lexend/lexend-800.woff2") format("woff2"); }
+
+:root {
+  --pizarra: #0E4A40;
+  --tiza: #F6F8F3;
+  --tinta: #08251F;
+  --dado: #FFD23F;
+  --linea: #0E4A4033;
+  --borde: clamp(16px, 4.7vw, 64px);
+  --aire: clamp(48px, 8vw, 112px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; background: var(--pizarra); }
+body { margin: 0; background: var(--tiza); color: var(--tinta); font: 400 17px/1.6 Lexend, system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul[role="list"], ol[role="list"], nav ul, .cierre ul { list-style: none; }
+h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+p { text-wrap: pretty; }
+img { display: block; max-width: 100%; height: auto; }
+em, strong { font-style: normal; font-weight: 600; }
+a { color: inherit; text-decoration-thickness: 1.5px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }
+main:focus { outline: none; }
+
+/* Aviso de pestaña nueva: flecha dibujada, con texto para lectores de pantalla */
+a[target="_blank"]:not(.boton, .video)::after {
+  content: ""; content: "" / " (se abre en otra pestaña)";
+  display: inline-block; width: .62em; height: .62em; margin-left: .3em; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 1h7v7M9 1 1 9' fill='none' stroke='%23000' stroke-width='1.7'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 1h7v7M9 1 1 9' fill='none' stroke='%23000' stroke-width='1.7'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.caja { max-width: 1328px; margin-inline: auto; padding-inline: var(--borde); }
+.saltar { position: absolute; left: 16px; top: -80px; z-index: 2; background: var(--tinta); color: var(--tiza); padding: 12px 20px; border-radius: 0 0 12px 12px; }
+.saltar:focus { top: 0; }
+
+.boton { display: inline-flex; align-items: center; min-height: 52px; padding: 12px 26px; border-radius: 999px; background: var(--dado); color: var(--tinta); font-size: 18px; font-weight: 600; line-height: 1.2; text-decoration: none; transition: background .15s; }
+.boton:hover { background: var(--tiza); }
+.boton.oscuro { background: var(--pizarra); color: var(--tiza); }
+.boton.oscuro:hover { background: var(--tinta); }
+.boton:focus-visible { border-radius: 999px; }
+.pizarra .boton:focus-visible, .banda .boton:focus-visible, .portada .boton:focus-visible { outline-color: var(--tiza); }
+.boton.oscuro:focus-visible { outline-color: var(--tinta); }
+
+/* Cabecera */
+.cabecera .caja { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 8px; min-height: 72px; }
+.logo { display: flex; align-items: center; min-height: 48px; }
+.logo img { width: clamp(100px, 11vw, 148px); }
+.cabecera ul { display: flex; column-gap: clamp(9px, 3vw, 40px); }
+.cabecera li a { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 48px; font-size: clamp(14px, 3.9vw, 17px); letter-spacing: -.015em; font-weight: 600; color: var(--pizarra); text-decoration: none; }
+.cabecera li a:hover, .cabecera li a[aria-current] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .4em; }
+
+/* Portada */
+.portada, .banda, .pizarra, .pie { background: var(--pizarra); color: var(--tiza); }
+.portada .caja { padding-top: clamp(40px, 6vw, 80px); }
+.portada h1 { font-size: clamp(42px, 8.6vw, 116px); font-weight: 800; line-height: 1.02; letter-spacing: -.035em; }
+.portada-entrada { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 48px; margin-top: clamp(20px, 3vw, 36px); }
+.portada-entrada p { max-width: 34em; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.5; }
+
+/* Las fichas, de pie sobre el borde de la pizarra */
+.fila-fichas { display: flex; justify-content: space-between; align-items: flex-end; overflow: hidden; padding-top: 14px; margin-top: clamp(18px, 3vw, 42px); }
+.portada .fila-fichas img { width: 14.6%; max-width: 128px; margin-bottom: -1.2%; }
+.fila-fichas img { animation: salir .5s cubic-bezier(.2, .9, .3, 1.15) backwards; transition: transform .25s cubic-bezier(.3, 1.6, .6, 1); }
+.fila-fichas img:hover { transform: translateY(-6%); }
+.fila-fichas img:nth-child(2) { animation-delay: .07s; }
+.fila-fichas img:nth-child(3) { animation-delay: .14s; }
+.fila-fichas img:nth-child(4) { animation-delay: .21s; }
+.fila-fichas img:nth-child(5) { animation-delay: .28s; }
+.fila-fichas img:nth-child(6) { animation-delay: .35s; }
+@keyframes salir { from { transform: translateY(100%); } }
+
+/* Tramos */
+.tramo { padding-block: var(--aire); }
+.grande { font-size: clamp(34px, 5vw, 64px); font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
+#juegos .grande { color: var(--pizarra); }
+
+.tarjetas { display: grid; gap: 40px clamp(20px, 2.6vw, 36px); margin-top: clamp(24px, 3.4vw, 48px); }
+.tarjeta { position: relative; }
+.tarjeta img, .lista-juegos img, .logo-juego { width: 100%; border-radius: 20px; }
+.tarjeta h3 { margin-top: 18px; font-size: clamp(23px, 2.2vw, 28px); font-weight: 600; }
+.tarjeta .frase { margin-block: 6px 8px; font-size: 18px; line-height: 1.45; }
+.tarjeta p:last-child { font-size: 16px; }
+.tarjeta a, .lista-juegos h2 a { text-decoration: none; }
+.tarjeta a::after, .lista-juegos h2 a::after { content: ""; position: absolute; inset: 0; border-radius: 20px; }
+.tarjeta:hover a, .lista-juegos li:hover h2 a { text-decoration: underline; text-decoration-thickness: 3px; }
+.tarjeta a:focus-visible, .lista-juegos h2 a:focus-visible { outline: none; }
+.tarjeta a:focus-visible::after, .lista-juegos h2 a:focus-visible::after { outline: 3px solid var(--pizarra); outline-offset: 6px; }
+
+.mision { display: grid; gap: 40px clamp(28px, 4vw, 56px); margin-top: clamp(28px, 4vw, 56px); }
+.mision li { display: grid; grid-template: auto 1fr / 56px 1fr; column-gap: 20px; }
+.mision img { width: 56px; grid-row: span 2; }
+.mision h3 { font-size: 24px; font-weight: 600; margin-bottom: 8px; }
+
+.dado { background: var(--dado); }
+.equipo-portada { display: grid; gap: 40px clamp(40px, 7vw, 112px); }
+.equipo-portada > div > p { margin-block: 20px 28px; max-width: 36em; }
+.equipo-portada ul { display: grid; gap: 22px 32px; align-content: center; }
+.equipo-portada li { display: flex; align-items: center; gap: 18px; }
+.equipo-portada li img { width: 42px; flex: none; }
+.equipo-portada li strong { display: block; font-size: 18px; line-height: 1.3; }
+.equipo-portada li span { font-size: 16px; }
+
+/* Páginas interiores */
+.banda .caja { display: grid; align-items: end; }
+.banda-texto { padding-block: clamp(36px, 5.5vw, 80px); }
+.banda h1 { font-size: clamp(40px, 7vw, 88px); font-weight: 800; letter-spacing: -.035em; line-height: 1.02; }
+.entrada { margin-top: 18px; max-width: 30em; font-size: clamp(18px, 1.8vw, 23px); line-height: 1.45; }
+.banda .fila-fichas { gap: clamp(8px, 1.4vw, 20px); justify-content: flex-start; margin: 0; }
+.banda .fila-fichas img { width: 52px; margin-bottom: -6px; }
+.con-fichas .banda-texto { padding-bottom: 28px; }
+.banda.seis .fila-fichas img { width: clamp(40px, 4.4vw, 64px); }
+
+.cuerpo { padding-block: clamp(8px, 2vw, 32px); }
+.fila { padding-block: clamp(32px, 4.5vw, 64px); }
+.fila + .fila { border-top: 2px solid var(--linea); }
+.fila > h2 { margin-bottom: 20px; font-size: clamp(25px, 2.4vw, 32px); font-weight: 800; letter-spacing: -.02em; color: var(--pizarra); }
+.descripcion p { max-width: 38em; font-size: clamp(18px, 1.5vw, 20px); }
+.descripcion p + p { margin-top: 1em; }
+
+.equipo { display: grid; gap: 36px 48px; }
+.equipo li { display: flex; gap: 20px; }
+.equipo img { width: 58px; flex: none; align-self: flex-start; }
+.equipo h3 { font-size: 21px; font-weight: 600; }
+.equipo .especialidad { margin-block: 2px 8px; color: var(--pizarra); font-size: 18px; }
+.equipo p { font-size: 16px; line-height: 1.5; }
+.equipo p strong { font-weight: 400; }
+.equipo a, .datos a { display: inline-block; padding-block: 10px; font-weight: 600; color: var(--pizarra); }
+
+.publicaciones ul { list-style: none; }
+.publicaciones li { max-width: 50em; }
+.publicaciones li + li { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--linea); }
+.publicaciones a { color: var(--pizarra); font-weight: 600; padding-block: 13px; }
+
+.lista-juegos li { position: relative; display: grid; gap: 24px clamp(32px, 6vw, 88px); align-items: center; padding-block: clamp(28px, 4.5vw, 64px); }
+.lista-juegos li + li { border-top: 2px solid var(--linea); }
+.lista-juegos h2 { font-size: clamp(32px, 4.6vw, 60px); font-weight: 800; letter-spacing: -.03em; color: var(--pizarra); }
+.lista-juegos .frase { margin-block: 14px 10px; font-size: clamp(20px, 2vw, 26px); font-weight: 600; line-height: 1.35; }
+.lista-juegos .boton { margin-top: 24px; }
+
+/* Ficha de juego */
+.banda-juego .caja { gap: 0 clamp(32px, 6vw, 88px); }
+.banda-juego .entrada { font-weight: 600; }
+.banda-juego .entrada + p { margin-top: 10px; }
+.banda-juego .boton { margin-top: 26px; }
+.sello { display: block; width: 180px; margin-top: 32px; }
+.banda-juego .logo-juego { margin-bottom: 40px; }
+.datos > div { display: grid; gap: 2px 32px; padding-block: 16px; border-top: 1px solid var(--linea); }
+.datos > div:first-child { border-top: 0; padding-top: 0; }
+.datos dt { font-weight: 600; }
+.datos dd { max-width: 40em; }
+.datos dd a { margin-block: -10px; }
+.video { position: relative; text-decoration: none; display: flex; align-items: center; justify-content: center; width: 100%; max-width: 800px; aspect-ratio: 16 / 9; border: 0; border-radius: 20px; overflow: hidden; background: var(--tinta); }
+.video img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .35; }
+.video .boton { position: relative; gap: 12px; }
+.video .boton::before { content: ""; border: solid transparent; border-width: 8px 0 8px 14px; border-left-color: currentColor; }
+.video:hover .boton { background: var(--tiza); }
+.nota { margin-top: 12px; font-size: 15px; }
+.otros { border-top: 2px solid var(--linea); padding-top: clamp(40px, 5vw, 64px); }
+.otros h2 { font-size: clamp(25px, 2.4vw, 32px); font-weight: 800; letter-spacing: -.02em; color: var(--pizarra); }
+
+/* 404 */
+.perdida .caja { padding-block: clamp(48px, 8vw, 104px); }
+.dados { display: flex; gap: 16px; margin-bottom: 40px; }
+.dados > * { width: clamp(72px, 11vw, 136px); aspect-ratio: 1; }
+.dados span { border-radius: 22%; border: 4px dashed #F6F8F380; }
+
+/* Pie */
+.pie .caja { padding-block: clamp(48px, 7vw, 96px) 40px; }
+.contacto h2 { font-size: clamp(34px, 5vw, 64px); font-weight: 800; letter-spacing: -.03em; }
+.contacto p { margin-top: 16px; font-size: clamp(18px, 1.8vw, 23px); }
+.correo { display: inline-block; padding-block: 8px; color: var(--dado); font-weight: 600; }
+.cierre { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: clamp(44px, 7vw, 88px); }
+.cierre ul { display: flex; gap: 24px; }
+.cierre li a { display: inline-flex; align-items: center; min-width: 44px; min-height: 48px; }
+
+@media (min-width: 620px) {
+  .tarjetas.dos, .mision, .equipo, .equipo-portada ul { grid-template-columns: repeat(2, 1fr); }
+  .banda.con-fichas .caja { grid-template-columns: 1fr auto; column-gap: 32px; }
+  .con-fichas .banda-texto { padding-bottom: clamp(36px, 5.5vw, 80px); }
+  .banda .fila-fichas img { width: clamp(64px, 8vw, 108px); margin-bottom: -10px; }
+  .datos > div { grid-template-columns: 12em 1fr; }
+}
+/* Las seis fichas juntas necesitan más sitio: van debajo hasta 1000 px */
+@media (max-width: 999.9px) {
+  .banda.seis .caja { grid-template-columns: 1fr; }
+  .banda.seis .banda-texto { padding-bottom: 28px; }
+}
+@media (min-width: 760px) {
+  .tarjetas { grid-template-columns: repeat(3, 1fr); }
+  .lista-juegos li { grid-template-columns: 7fr 6fr; }
+  .banda-juego .caja { grid-template-columns: 1fr 1fr; align-items: center; }
+  .banda-juego .logo-juego { margin-block: 48px; }
+}
+@media (min-width: 1000px) {
+  .fila { display: grid; grid-template-columns: 3fr 9fr; column-gap: 40px; }
+  .equipo-portada { grid-template-columns: 5fr 8fr; column-gap: 72px; }
+  .mision img { width: 72px; }
+  .mision li { grid-template: auto 1fr / 72px 1fr; column-gap: 28px; }
+  .mision h3 { font-size: 30px; }
+  .cierre ul { margin-left: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .fila-fichas img:hover { transform: none; }
+}
