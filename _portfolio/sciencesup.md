@@ -11,7 +11,7 @@ description: "Science's Up!, un juego de Dyngos. Personajes de la ciencia en tre
 datos:
   Tipo: "Juego de naipes (juego de charadas)."
   Número de jugadores: "Mínimo dos equipos de dos jugadores cada uno, hasta un máximo de cuatro equipos de cuatro jugadores cada uno. En el modo clase, dirigido por el profesorado, cada equipo puede tener hasta ocho jugadores."
-  Edad recomendada: "A partir de 14 años. Recomendado para reforzar conocimientos sobre la historia de la ciencia en distintos cursos de la ESO y Bachillerato, en función del nivel de dificultad (3)."
+  Edad recomendada: "A partir de 14 años. Recomendado para reforzar conocimientos sobre la historia de la ciencia en distintos cursos de la ESO y Bachillerato, según el nivel de dificultad elegido (hay tres)."
   Componentes: "Baraja de naipes Print&Play y aplicación web."
   Equipo: "Diego Nieto Lugilde, Carlos J. Torrecilla Salinas, Pedro Álvarez Lloret, Marta Nieto Lugilde, Cristina Aznarte Mellado, Rafael Navajas Pérez."
   Fecha de creación: "2020"
