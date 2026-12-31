@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{%- assign t = site.data.textos[page.lang] -%}
 <article>
   <div class="banda banda-juego">
     <div class="caja">
@@ -8,38 +9,38 @@ layout: default
         <h1>{{ page.title }}</h1>
         <p class="entrada">{{ page.frase }}</p>
         <p>{{ page.resumen }}</p>
-        {% if page.web %}<a class="boton" href="{{ page.web }}" target="_blank" rel="noopener">Ir a la web del juego</a>{% endif %}
-        <img class="sello" src="{{ '/assets/img/marca/dyngos-sello-fondo-oscuro.svg' | relative_url }}" alt="Un juego de Dyngos" width="201" height="30">
+        {% if page.web %}<a class="boton" href="{{ page.web }}" target="_blank" rel="noopener">{{ t.web_juego }}</a>{% endif %}
+        <img class="sello" src="{{ '/assets/img/marca/' | append: t.sello_img | relative_url }}" alt="{{ t.sello }}" width="{{ t.sello_ancho }}" height="30">
       </div>
-      <img class="logo-juego" src="{{ page.logo | relative_url }}" alt="Logo de {{ page.title }}" width="900" height="650">
+      <img class="logo-juego" src="{{ page.logo | relative_url }}" alt="{{ t.logo_de }} {{ page.title }}" width="900" height="650">
     </div>
   </div>
 
   <div class="caja cuerpo">
     <section class="fila descripcion">
-      <h2>Descripción</h2>
+      <h2>{{ t.descripcion }}</h2>
       <div>{{ content }}</div>
     </section>
     {%- if page.video %}
     <section class="fila">
-      <h2>Vídeo tutorial</h2>
+      <h2>{{ t.video }}</h2>
       <div>
-        <a class="video" href="https://www.youtube.com/watch?v={{ page.video }}" data-video="{{ page.video }}" data-titulo="Vídeo tutorial de {{ page.title }}" target="_blank" rel="noopener">
+        <a class="video" href="https://www.youtube.com/watch?v={{ page.video }}" data-video="{{ page.video }}" data-titulo="{{ t.video_de }} {{ page.title }}" target="_blank" rel="noopener">
           <img src="{{ page.logo | relative_url }}" alt="" width="900" height="650" loading="lazy">
-          <span class="boton">Ver el vídeo</span>
+          <span class="boton">{{ t.ver_video }}</span>
         </a>
-        <p class="nota">El vídeo está en YouTube y no se carga hasta que lo pulsas.</p>
+        <p class="nota">{{ t.video_nota }}</p>
       </div>
     </section>
     {%- endif %}
     <section class="fila">
-      <h2>Datos del juego</h2>
+      <h2>{{ t.datos }}</h2>
       <dl class="datos">
         {%- for d in page.datos %}
         <div><dt>{{ d[0] }}</dt><dd>{{ d[1] }}</dd></div>
         {%- endfor %}
         {%- if page.web %}
-        <div><dt>Página web del juego</dt><dd><a href="{{ page.web }}" target="_blank" rel="noopener">{{ page.web_texto | default: page.web }}</a></dd></div>
+        <div><dt>{{ t.pagina_web }}</dt><dd><a href="{{ page.web }}" target="_blank" rel="noopener">{{ page.web_texto | default: page.web }}</a></dd></div>
         {%- endif %}
       </dl>
     </section>
@@ -47,9 +48,9 @@ layout: default
 
   <aside class="tramo otros" aria-labelledby="otros">
     <div class="caja">
-      <h2 id="otros">Los otros juegos</h2>
+      <h2 id="otros">{{ t.otros }}</h2>
       <ul class="tarjetas dos" role="list">
-        {%- for juego in site.portfolio %}{% unless juego.url == page.url %}{% include tarjeta.html juego=juego %}{% endunless %}{% endfor %}
+        {%- for juego in site[page.collection] %}{% unless juego.url == page.url %}{% include tarjeta.html juego=juego %}{% endunless %}{% endfor %}
       </ul>
     </div>
   </aside>

@@ -4,31 +4,43 @@
   especialidad: Geología
   ficha: geologia
   afiliacion: "**Departamento de Geología, Universidad de Oviedo**, Oviedo, España."
+  especialidad_en: Geology
+  afiliacion_en: "**Department of Geology, University of Oviedo**, Oviedo, Spain."
 
 - nombre: Cristina Aznarte-Mellado
   especialidad: Física y Química
   ficha: fisica-y-quimica
   afiliacion: "**Departamento de Física y Química, IES Aricel**, Albolote, Granada, España."
+  especialidad_en: Physics and Chemistry
+  afiliacion_en: "**Department of Physics and Chemistry, IES Aricel**, Albolote, Granada, Spain."
   web: http://cristinaaznarte.com/
 
 - nombre: Rafael Navajas-Pérez
   especialidad: Genética
   ficha: genetica
   afiliacion: "**Departamento de Genética, Universidad de Granada**, Granada, España."
+  especialidad_en: Genetics
+  afiliacion_en: "**Department of Genetics, University of Granada**, Granada, Spain."
   web: http://www.rafaelnavajas.eu/
 
 - nombre: Diego Nieto-Lugilde
   especialidad: Botánica y Ecología
   ficha: botanica-y-ecologia
   afiliacion: "**Departamento de Botánica, Ecología y Fisiología Vegetal, Universidad de Córdoba**, Córdoba, España."
+  especialidad_en: Botany and Ecology
+  afiliacion_en: "**Department of Botany, Ecology and Plant Physiology, University of Córdoba**, Córdoba, Spain."
   web: https://dnietolugilde.com/
 
 - nombre: Marta Nieto-Lugilde
   especialidad: Biología
   ficha: biologia
   afiliacion: "**Department of Biology, Duke University**, Durham, NC, Estados Unidos."
+  especialidad_en: Biology
+  afiliacion_en: "**Department of Biology, Duke University**, Durham, NC, United States."
 
 - nombre: Carlos J. Torrecilla-Salinas
   especialidad: Informática
   ficha: informatica
   afiliacion: "**Departamento de Lenguajes y Sistemas, Universidad de Sevilla**, Sevilla, España y **WISE Lab, Vrije Universiteit Brussel**, Bruselas, Bélgica."
+  especialidad_en: Computer Science
+  afiliacion_en: "**Department of Languages and Systems, University of Seville**, Seville, Spain, and **WISE Lab, Vrije Universiteit Brussel**, Brussels, Belgium."

@@ -1,12 +1,12 @@
 <footer class="pie" id="contacto">
   <div class="caja">
     <div class="contacto">
-      <h2>¿Echamos una de ciencia?</h2>
-      <p>Escríbenos a <a class="correo" href="mailto:{{ site.correo }}">{{ site.correo }}</a></p>
+      <h2>{{ t.contacto }}</h2>
+      <p>{{ t.escribenos }} <a class="correo" href="mailto:{{ site.correo }}">{{ site.correo }}</a></p>
     </div>
     <div class="cierre">
       <img src="{{ '/assets/img/marca/dyngos-horizontal-fondo-oscuro.svg' | relative_url }}" alt="Dyngos" width="148" height="38" loading="lazy">
-      <p>{{ site.tagline }}</p>
+      <p>{{ t.lema }}</p>
       <ul>
         <li><a href="{{ site.youtube }}" target="_blank" rel="noopener">YouTube</a></li>
         <li><a href="{{ site.github }}" target="_blank" rel="noopener">GitHub</a></li>

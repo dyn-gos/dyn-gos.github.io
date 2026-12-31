@@ -1,12 +1,13 @@
 <header class="cabecera">
   <div class="caja">
-    <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/marca/dyngos-horizontal-fondo-claro.svg' | relative_url }}" alt="Dyngos, inicio" width="148" height="38"></a>
-    <nav aria-label="Principal">
+    <a class="logo" href="{{ t.inicio | relative_url }}"><img src="{{ '/assets/img/marca/dyngos-horizontal-fondo-claro.svg' | relative_url }}" alt="{{ t.logo_inicio }}" width="148" height="38"></a>
+    <nav aria-label="{{ t.principal }}">
       <ul>
-        {%- for enlace in site.menu %}
-        <li><a href="{{ enlace.url | relative_url }}"{% if page.url == enlace.url %} aria-current="page"{% elsif page.collection == "portfolio" and enlace.url == "/juegos/" %} aria-current="true"{% endif %}>{{ enlace.texto }}</a></li>
+        {%- for enlace in t.menu %}
+        <li><a href="{{ enlace.url | relative_url }}"{% if page.url == enlace.url %} aria-current="page"{% elsif page.layout == "juego" and enlace.url == t.ruta_juegos %} aria-current="true"{% endif %}>{{ enlace.texto }}</a></li>
         {%- endfor %}
       </ul>
     </nav>
+    <a class="idioma" href="{{ otra | relative_url }}" hreflang="{{ t.otro_lang }}" lang="{{ t.otro_lang }}" aria-label="{{ t.otro_idioma }}. {{ t.ver_en_otro }}">{{ t.otro_idioma }}</a>
   </div>
 </header>

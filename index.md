@@ -2,6 +2,7 @@
 layout: portada
 title: Dyngos
 permalink: /index.html
+otra: /en/
 titular: Aprender ciencia es cosa de juego
 entrada: Juegos de mesa y digitales, creados por docentes e investigadores para el aula y para casa.
 ---

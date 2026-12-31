@@ -1,11 +1,18 @@
+{%- assign t = site.data.textos[page.lang] -%}{%- include idioma.html -%}
 <!DOCTYPE html>
-<html lang="es">
+<html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0E4A40">
   {% seo %}
   {% feed_meta %}
+  {%- unless page.unica %}
+  {%- assign esta = page.url | replace: "/index.html", "/" %}
+  <link rel="alternate" hreflang="{{ page.lang }}" href="{{ esta | absolute_url }}">
+  <link rel="alternate" hreflang="{{ t.otro_lang }}" href="{{ otra | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{% if page.lang == 'es' %}{{ esta | absolute_url }}{% else %}{{ otra | absolute_url }}{% endif %}">
+  {%- endunless %}
   <link rel="icon" href="{{ '/assets/favicon.ico' | relative_url }}" sizes="32x32">
   <link rel="icon" href="{{ '/assets/img/marca/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="apple-touch-icon" href="{{ '/assets/img/marca/apple-touch-icon.png' | relative_url }}">
@@ -14,7 +21,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/dyngos.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
-  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <a class="saltar" href="#contenido">{{ t.saltar }}</a>
   {% include cabecera.html %}
   <main id="contenido" tabindex="-1">
     {{ content }}

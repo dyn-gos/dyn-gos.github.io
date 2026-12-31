@@ -1,0 +1,19 @@
+{%- assign t = site.data.textos[page.lang] -%}
+{%- if page.lang == "en" -%}{%- assign s = "_en" -%}{%- else -%}{%- assign s = "" -%}{%- endif -%}
+{%- assign c_esp = "especialidad" | append: s -%}{%- assign c_afi = "afiliacion" | append: s -%}{%- assign c_obj = "objetivo" | append: s -%}{%- assign c_des = "descripcion" | append: s -%}
+<section class="fila">
+<h2>{{ t.equipo }}</h2>
+<ul class="equipo" role="list">
+{%- for p in site.data.equipo %}
+<li>
+  {% include ficha.html ficha=p.ficha fondo="claro" %}
+  <div>
+    <h3>{{ p.nombre }}</h3>
+    <p class="especialidad">{{ p[c_esp] }}</p>
+    {{ p[c_afi] | markdownify | strip }}
+    {% if p.web %}<p><a href="{{ p.web }}" target="_blank" rel="noopener">{{ p.web | remove: "https://" | remove: "http://" | remove: "www." | remove: "/" }}</a></p>{% endif %}
+  </div>
+</li>
+{%- endfor %}
+</ul>
+</section>

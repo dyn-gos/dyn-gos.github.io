@@ -12,10 +12,21 @@ Código de <https://dyn-gos.github.io>. GitHub Pages la compila con Jekyll desde
 | Texto de «Quiénes somos» | `pages/about.md` |
 | Publicaciones | `pages/publications.md` |
 | Los juegos | `_portfolio/`, un archivo por juego |
-| Correo, YouTube, GitHub y menú | `_config.yml` |
+| Correo, YouTube y GitHub | `_config.yml` |
 | Colores y diseño | `assets/css/dyngos.css` |
 
-Para añadir un juego, copia un archivo de `_portfolio/`, cambia sus datos y guarda su logo (900 × 650) en `assets/img/juegos/`. Aparecerá solo en la portada y en la página de juegos.
+Para añadir un juego, copia un archivo de `_portfolio/` y otro de `_portfolio_en/`, cambia sus datos y guarda su logo (900 × 650) en `assets/img/juegos/`. Aparecerá solo en la portada y en la página de juegos.
+
+## Los dos idiomas
+
+La web está en español (`/`) y en inglés (`/en/`). Cada página enlaza con su traducción. **Al cambiar algo en un idioma, cámbialo también en el otro:**
+
+| Español | Inglés |
+|---|---|
+| `index.md`, `pages/` | `en/` |
+| `_portfolio/` | `_portfolio_en/` (mismo nombre de archivo) |
+| `_data/mision.yml`, `_data/equipo.yml` | mismo archivo, campos acabados en `_en` |
+| `_data/textos.yml` (menú, botones, títulos), bloque `es` | mismo archivo, bloque `en` |
 
 ## Verla en tu ordenador
 

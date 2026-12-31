@@ -1,9 +1,17 @@
 # Los cuatro objetivos, numerados con las caras del dado (1 a 4).
 - objetivo: Crear
   descripcion: "Diseñamos juegos y actividades para aprender ciencia, y los compartimos con la comunidad educativa y con toda la ciudadanía."
+  objetivo_en: Create
+  descripcion_en: "We design games and activities for learning science, and we share them with teachers, students and the public."
 - objetivo: Divulgar
   descripcion: "Acercamos la cultura científica a la población con experiencias de las que se aprende, y buscamos que el alumnado de distintos niveles se implique más."
+  objetivo_en: Share
+  descripcion_en: "We bring scientific culture to people through experiences they learn from, and we aim to get students of different levels more involved."
 - objetivo: Enseñar jugando
   descripcion: "Llevamos el juego a la enseñanza de las principales áreas científicas: Biología, Geología, Física, Química y Matemáticas."
+  objetivo_en: Teach through play
+  descripcion_en: "We bring play into the teaching of the main scientific fields: Biology, Geology, Physics, Chemistry and Mathematics."
 - objetivo: Poner a prueba
   descripcion: "Comprobamos el potencial educativo de nuestros juegos y si son fáciles de usar para enseñar ciencias."
+  objetivo_en: Put to the test
+  descripcion_en: "We test the educational potential of our games and how easy they are to use for teaching science."

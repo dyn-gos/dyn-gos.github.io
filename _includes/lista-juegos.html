@@ -1,0 +1,15 @@
+{%- assign t = site.data.textos[page.lang] -%}
+{%- if page.lang == "en" -%}{%- assign juegos = site.portfolio_en -%}{%- else -%}{%- assign juegos = site.portfolio -%}{%- endif -%}
+<ul class="lista-juegos" role="list">
+{%- for juego in juegos %}
+<li>
+  <img src="{{ juego.logo | relative_url }}" alt="" width="900" height="650"{% unless forloop.first %} loading="lazy"{% endunless %}>
+  <div>
+    <h2><a href="{{ juego.url | relative_url }}">{{ juego.title }}</a></h2>
+    <p class="frase">{{ juego.frase }}</p>
+    <p>{{ juego.resumen }}</p>
+    <span class="boton oscuro" aria-hidden="true">{{ t.ver_juego }}</span>
+  </div>
+</li>
+{%- endfor %}
+</ul>

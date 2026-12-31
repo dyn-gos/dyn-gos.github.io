@@ -17,19 +17,4 @@ DyNGoS (Dynamic Network for Gamification of Science) es una red interdisciplinar
 </div>
 </section>
 
-<section class="fila">
-<h2>El equipo</h2>
-<ul class="equipo" role="list">
-{%- for p in site.data.equipo %}
-<li>
-  {% include ficha.html ficha=p.ficha fondo="claro" %}
-  <div>
-    <h3>{{ p.nombre }}</h3>
-    <p class="especialidad">{{ p.especialidad }}</p>
-    {{ p.afiliacion | markdownify | strip }}
-    {% if p.web %}<p><a href="{{ p.web }}" target="_blank" rel="noopener">{{ p.web | remove: "https://" | remove: "http://" | remove: "www." | remove: "/" }}</a></p>{% endif %}
-  </div>
-</li>
-{%- endfor %}
-</ul>
-</section>
+{% include equipo.html %}

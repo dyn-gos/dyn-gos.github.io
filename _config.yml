@@ -13,12 +13,6 @@ correo: sciencesupgame@gmail.com
 github: https://github.com/dyn-gos
 youtube: https://www.youtube.com/channel/UC_ngD-0-CsJHp2nJVq7IGzQ
 
-# Menú de la cabecera
-menu:
-  - { texto: Juegos, url: /juegos/ }
-  - { texto: Equipo, url: /about/ }
-  - { texto: Publicaciones, url: /publications/ }
-
 # El diseño está en este mismo repositorio. Con «null», GitHub Pages no añade
 # su tema por defecto ni depende de ninguno ajeno.
 theme: null
@@ -28,10 +22,14 @@ collections:
   portfolio:                 # los juegos
     output: true
     permalink: /:collection/:name
+  portfolio_en:              # los juegos, en inglés
+    output: true
+    permalink: /en/portfolio/:name
 
 defaults:
   - scope: { path: "" }
     values:
+      lang: es
       image:                 # imagen al compartir un enlace
         path: /assets/img/marca/compartir-1200x630.png
         width: 1200
@@ -39,6 +37,25 @@ defaults:
         alt: "Dyngos. Juegos para aprender ciencia"
   - scope: { path: "", type: portfolio }
     values:
+      layout: juego
+  - scope: { path: en }      # páginas en inglés
+    values:
+      lang: en
+      locale: en_GB
+      image:
+        path: /assets/img/marca/compartir-1200x630-en.png
+        width: 1200
+        height: 630
+        alt: "Dyngos. Games for learning science"
+  - scope: { path: "", type: portfolio_en }
+    values:
+      lang: en
+      locale: en_GB
+      image:
+        path: /assets/img/marca/compartir-1200x630-en.png
+        width: 1200
+        height: 630
+        alt: "Dyngos. Games for learning science"
       layout: juego
 
 exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor, .jekyll-cache]

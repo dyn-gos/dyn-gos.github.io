@@ -1,0 +1,4 @@
+{%- comment -%} Dirección de esta misma página en el otro idioma. {%- endcomment -%}
+{%- if page.otra -%}{%- assign otra = page.otra -%}
+{%- elsif page.lang == "en" -%}{%- assign otra = page.url | remove_first: "/en" -%}
+{%- else -%}{%- assign otra = page.url | prepend: "/en" -%}{%- endif -%}

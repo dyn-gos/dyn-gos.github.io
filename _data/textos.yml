@@ -1,0 +1,77 @@
+# Textos fijos del diseño en los dos idiomas (menú, botones, títulos).
+es:
+  menu:
+    - { texto: Juegos, url: /juegos/ }
+    - { texto: Equipo, url: /about/ }
+    - { texto: Publicaciones, url: /publications/ }
+  inicio: /
+  ruta_juegos: /juegos/
+  ruta_equipo: /about/
+  otro_idioma: English
+  otro_idioma_corto: EN
+  otro_lang: en
+  ver_en_otro: Read this page in English
+  saltar: Saltar al contenido
+  logo_inicio: "Dyngos, inicio"
+  principal: Principal
+  lema: Juegos para aprender ciencia
+  contacto: "¿Echamos una de ciencia?"
+  escribenos: Escríbenos a
+  ver_juegos: Ver los juegos
+  ver_juego: Ver el juego
+  seis_fichas: "Seis fichas de juego con forma de matraz, una por especialidad:"
+  los_juegos: Los juegos
+  mision: Nuestra misión
+  equipo: El equipo
+  conocer_equipo: Conocer al equipo
+  web_juego: Ir a la web del juego
+  sello: Un juego de Dyngos
+  sello_img: dyngos-sello-fondo-oscuro.svg
+  sello_ancho: 201
+  logo_de: Logo de
+  descripcion: Descripción
+  video: Vídeo tutorial
+  video_de: Vídeo tutorial de
+  ver_video: Ver el vídeo
+  video_nota: El vídeo está en YouTube y no se carga hasta que lo pulsas.
+  datos: Datos del juego
+  pagina_web: Página web del juego
+  otros: Los otros juegos
+en:
+  menu:
+    - { texto: Games, url: /en/games/ }
+    - { texto: Team, url: /en/about/ }
+    - { texto: Publications, url: /en/publications/ }
+  inicio: /en/
+  ruta_juegos: /en/games/
+  ruta_equipo: /en/about/
+  otro_idioma: Español
+  otro_idioma_corto: ES
+  otro_lang: es
+  ver_en_otro: Leer esta página en español
+  saltar: Skip to content
+  logo_inicio: "Dyngos, home"
+  principal: Main
+  lema: Games for learning science
+  contacto: "Fancy a round of science?"
+  escribenos: Write to us at
+  ver_juegos: See the games
+  ver_juego: See the game
+  seis_fichas: "Six flask-shaped game pieces, one for each field:"
+  los_juegos: The games
+  mision: Our mission
+  equipo: The team
+  conocer_equipo: Meet the team
+  web_juego: Go to the game's website
+  sello: A Dyngos game
+  sello_img: dyngos-sello-fondo-oscuro-en.svg
+  sello_ancho: 165
+  logo_de: Logo of
+  descripcion: Description
+  video: Video tutorial
+  video_de: Video tutorial for
+  ver_video: Watch the video
+  video_nota: The video is on YouTube and only loads when you press it.
+  datos: Game details
+  pagina_web: Game website
+  otros: The other games
