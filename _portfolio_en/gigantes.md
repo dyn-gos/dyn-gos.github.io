@@ -12,7 +12,8 @@ datos:
   Number of players: "Two to four teams. With one phone each, two to four players per team. In class mode, run by the teacher, each team can have up to eight players."
   Recommended age: "ESO and Bachillerato (secondary education in Spain, ages 12-18). The level depends on the figures each teacher chooses."
   Components: "Web app in Spanish and English, Excel template for creating decks and two sample decks (sciences and humanities)."
-  Based on: "Science's Up!, by Diego Nieto Lugilde, Carlos Torrecilla-Salinas, Pedro Álvarez Lloret, Marta Nieto Lugilde, Cristina Aznarte Mellado and Rafael Navajas Pérez."
+  Team: "Diego Nieto Lugilde, Carlos Torrecilla-Salinas, Pedro Álvarez Lloret, Marta Nieto Lugilde, Cristina Aznarte Mellado and Rafael Navajas Pérez."
+  Based on: "Science's Up!"
   Year of creation: "2027"
 ---
 

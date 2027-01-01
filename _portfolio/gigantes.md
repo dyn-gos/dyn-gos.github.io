@@ -12,7 +12,8 @@ datos:
   Número de jugadores: "De dos a cuatro equipos. Con un móvil por persona, de dos a cuatro jugadores en cada uno. En el modo clase, dirigido por el profesorado, cada equipo puede tener hasta ocho jugadores."
   Edad recomendada: "ESO y Bachillerato. El nivel lo marcan los personajes que elige cada docente."
   Componentes: "Aplicación web, en español y en inglés, plantilla de Excel para crear mazos y dos mazos de ejemplo (ciencias y letras)."
-  Basado en: "Science's Up!, de Diego Nieto Lugilde, Carlos Torrecilla-Salinas, Pedro Álvarez Lloret, Marta Nieto Lugilde, Cristina Aznarte Mellado y Rafael Navajas Pérez."
+  Equipo: "Diego Nieto Lugilde, Carlos Torrecilla-Salinas, Pedro Álvarez Lloret, Marta Nieto Lugilde, Cristina Aznarte Mellado y Rafael Navajas Pérez."
+  Basado en: "Science's Up!"
   Fecha de creación: "2027"
 ---
 
