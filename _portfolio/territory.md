@@ -11,7 +11,7 @@ datos:
   Número de jugadores: "3-6 jugadores."
   Edad recomendada: "16 años."
   Componentes: "Tablero, tarjetas de objetivos, fichas y contadores. Opcionalmente, hemos desarrollado un dispositivo RFID para escanear fichas y actualizar contadores en un dispositivo portátil (móvil o tablet)."
-  Equipo: "Diego Nieto Lugilde y Carlos Torrecilla Salinas."
+  Equipo: "Diego Nieto Lugilde y Carlos Torrecilla-Salinas."
   Fecha de creación: "2019"
 ---
 

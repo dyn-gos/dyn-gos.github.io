@@ -190,7 +190,7 @@ html[lang="en"] a[target="_blank"]:not(.boton, .video)::after { content: ""; con
 .cierre li a { display: inline-flex; align-items: center; min-width: 44px; min-height: 48px; }
 
 @media (min-width: 620px) {
-  .tarjetas.dos, .mision, .equipo, .equipo-portada ul { grid-template-columns: repeat(2, 1fr); }
+  .tarjetas.cuatro, .mision, .equipo, .equipo-portada ul { grid-template-columns: repeat(2, 1fr); }
   .banda.con-fichas .caja { grid-template-columns: 1fr auto; column-gap: 32px; }
   .con-fichas .banda-texto { padding-bottom: clamp(36px, 5.5vw, 80px); }
   .banda .fila-fichas img { width: clamp(64px, 8vw, 108px); margin-bottom: -10px; }
@@ -208,6 +208,7 @@ html[lang="en"] a[target="_blank"]:not(.boton, .video)::after { content: ""; con
   .banda-juego .logo-juego { margin-block: 48px; }
 }
 @media (min-width: 1000px) {
+  .tarjetas.cuatro { grid-template-columns: repeat(4, 1fr); }
   .fila { display: grid; grid-template-columns: 3fr 9fr; column-gap: 40px; }
   .equipo-portada { grid-template-columns: 5fr 8fr; column-gap: 72px; }
   .mision img { width: 72px; }

@@ -13,7 +13,7 @@ datos:
   Number of players: "From two teams of two players each to a maximum of four teams of four players each. In class mode, run by the teacher, each team can have up to eight players."
   Recommended age: "14 and up. Recommended for reinforcing knowledge of the history of science in different years of ESO and Bachillerato (secondary education in Spain), depending on the difficulty level chosen (there are three)."
   Components: "Print&Play deck and web app (in Spanish and English)."
-  Team: "Diego Nieto Lugilde, Carlos J. Torrecilla Salinas, Pedro Álvarez Lloret, Marta Nieto Lugilde, Cristina Aznarte Mellado, Rafael Navajas Pérez."
+  Team: "Diego Nieto Lugilde, Carlos Torrecilla-Salinas, Pedro Álvarez Lloret, Marta Nieto Lugilde, Cristina Aznarte Mellado, Rafael Navajas Pérez."
   Year of creation: "2020"
 ---
 

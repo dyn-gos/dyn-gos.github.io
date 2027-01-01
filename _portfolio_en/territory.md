@@ -11,7 +11,7 @@ datos:
   Number of players: "3-6 players."
   Recommended age: "16."
   Components: "Board, objective cards, tokens and counters. As an option, we have developed an RFID device that scans tokens and updates the counters on a portable device (phone or tablet)."
-  Team: "Diego Nieto Lugilde and Carlos Torrecilla Salinas."
+  Team: "Diego Nieto Lugilde and Carlos Torrecilla-Salinas."
   Year of creation: "2019"
 ---
 

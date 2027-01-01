@@ -49,7 +49,7 @@ layout: default
   <aside class="tramo otros" aria-labelledby="otros">
     <div class="caja">
       <h2 id="otros">{{ t.otros }}</h2>
-      <ul class="tarjetas dos" role="list">
+      <ul class="tarjetas" role="list">
         {%- for juego in site[page.collection] %}{% unless juego.url == page.url %}{% include tarjeta.html juego=juego %}{% endunless %}{% endfor %}
       </ul>
     </div>
